@@ -25,6 +25,8 @@ Pickle Fight 適合在一個球場安排匹克球雙打。你可以選擇輪轉�
 
 ## 聯絡我們
 
+支援信箱 [picklefightservice@gmail.com](mailto:picklefightservice@gmail.com)
+
 [到 GitHub 回報問題](https://github.com/lebonthe/pickle-fight-support/issues)。GitHub 回報需要 GitHub 帳號，內容會公開顯示。
 
 回報問題時，請附上 App 版本、裝置型號、系統版本及遇到問題時的操作步驟。若需附上截圖，請先遮蔽球友姓名。
