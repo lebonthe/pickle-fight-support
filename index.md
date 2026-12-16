@@ -5,6 +5,8 @@ lang: zh-Hant
 
 # Pickle Fight 支援
 
+**支援信箱** [picklefightservice@gmail.com](mailto:picklefightservice@gmail.com)
+
 Pickle Fight 適合在一個球場安排匹克球雙打。你可以選擇輪轉方式、記錄賽果，並在打完後分享今日戰績。
 
 ## 怎麼開始排場？
@@ -24,8 +26,6 @@ Pickle Fight 適合在一個球場安排匹克球雙打。你可以選擇輪轉�
 至少完成一場後，在「今日對戰」點「分享今日對戰」。選擇逐場結果、全場統計或兩者一起匯出，再選擇文字、圖片、CSV 或 PDF。
 
 ## 聯絡我們
-
-支援信箱 [picklefightservice@gmail.com](mailto:picklefightservice@gmail.com)
 
 [到 GitHub 回報問題](https://github.com/lebonthe/pickle-fight-support/issues)。GitHub 回報需要 GitHub 帳號，內容會公開顯示。
 
